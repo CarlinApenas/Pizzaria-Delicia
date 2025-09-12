@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body { font-family: Arial, sans-serif; line-height: 1.6; }
+
+header {
+  position: fixed; top: 0; width: 100%;
+  background: #09bba1; color: #ffffff;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+header .logo { display: flex; align-items: center; }
+header .logo img { height: 40px; margin-right: 10px; }
+header nav ul { display: flex; list-style: none; }
+header nav ul li { margin: 0 10px; }
+header nav ul li a { color: #fff; text-decoration: none; }
+
+.hero {
+  height: 100vh;
+  background: url('IMG/img 1.jpg') center repeat;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  color: white; text-shadow: 2px 2px 5px black;
+  padding-top: 60px;
+}
+
+section { padding: 80px 20px; text-align: center; }
+.beneficios .cards { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.card { background: #ffdc9c; padding: 20px; border-radius: 10px; width: 250px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+
+.tags span {
+  display: inline-block; background: #0a90d8; color: rgb(255, 255, 255); padding: 8px 15px;
+  border-radius: 20px; margin: 5px; font-size: 14px;
+}
+
+.depoimento {
+    display: none;
+}
+
+.depoimento.ativo {
+    display: block;
+}
+
+.depoimento img { width: 200px; border-radius: 50%; margin-bottom: 10px; }
+.botoes button { margin: 10px; padding: 10px 20px; }
+
+form { display: flex; flex-direction: column; max-width: 400px; margin: auto; text-align: left; }
+form input, form select { padding: 8px; margin: 5px 0 15px; width: 100%; }
+form .radio, form .checkbox { display: flex; gap: 10px; margin-bottom: 15px; }
+form button { padding: 10px; background: #1ddf6e; color: white; border: none; border-radius: 5px; cursor: pointer; }
+
+footer { background: #222; color: #fff; padding: 20px; text-align: center; }
+footer .social a { color: white; margin: 0 10px; font-size: 20px; }
+
+.agradecimento { text-align: center; margin-top: 100px; }
+.agradecimento a { display: inline-block; margin-top: 20px; padding: 10px 20px; background: #10f145; color: white; text-decoration: none; border-radius: 5px; }
+
+@media (max-width: 768px) {
+  header nav ul { flex-direction: column; position: absolute; top: 60px; right: 0; background: #0cdc43; display: none; }
+  .beneficios .cards { flex-direction: column; align-items: center; }
+}
